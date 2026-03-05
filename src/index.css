@@ -1,0 +1,26 @@
+:root {
+  --surface: #ffffff;
+  --line: #dbe3f3;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--text-primary);
+  background: linear-gradient(180deg, #fcfdff 0%, #f7f9fe 100%);
+  line-height: 1.45;
+}
